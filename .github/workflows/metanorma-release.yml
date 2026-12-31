@@ -39,7 +39,7 @@ jobs:
         with:
           submodules: ${{ inputs.submodules }}
 
-      - uses: actions-mn/site-gen@v1
+      - uses: actions-mn/site-gen@v2
         with:
           agree-to-terms: 'true'
           install-fonts: 'true'
