@@ -35,7 +35,7 @@ jobs:
     runs-on: ubuntu-latest
     container: docker://metanorma/metanorma
     steps:
-      - uses: actions/checkout@v4
+      - uses: actions/checkout@v7
         with:
           submodules: ${{ inputs.submodules }}
 
@@ -45,7 +45,7 @@ jobs:
           install-fonts: 'true'
           continue-without-fonts: 'true'
 
-      - uses: actions-mn/release@main
+      - uses: actions-mn/release@v1
         with:
           token: ${{ secrets.token || secrets.GITHUB_TOKEN }}
           default-visibility: ${{ inputs.default-visibility }}
